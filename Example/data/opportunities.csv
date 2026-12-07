@@ -1,0 +1,6 @@
+opportunity_id,customer_id,product,revenue,status
+1001,1,Analytics,25000,Won
+1002,2,Reporting,12000,Won
+1003,3,Analytics,8000,Lost
+1004,4,DataPlatform,18000,Won
+1005,5,Reporting,9000,Won

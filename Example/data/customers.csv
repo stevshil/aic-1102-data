@@ -1,0 +1,6 @@
+customer_id,customer_name,segment
+1,Acme Ltd,Enterprise
+2,Globex Corp,Enterprise
+3,Northwind Retail,SMB
+4,Fabrikam,MidMarket
+5,Adventure Works,SMB
